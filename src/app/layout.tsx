@@ -53,7 +53,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${poppins.variable} ${sora.variable}`} suppressHydrationWarning>
+    <html lang="en" className={`${poppins.variable} ${sora.variable} scroll-smooth`} suppressHydrationWarning>
       <body className={`${poppins.className} text-zinc-900 dark:text-white antialiased selection:bg-[#9A91E9] selection:text-white transition-colors duration-300 bg-[#FAFAFA] dark:bg-[#0F0F0F]`}>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
           <Navbar />
