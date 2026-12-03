@@ -52,7 +52,7 @@ export const HACKATHONS: HackathonItem[] = [
   {
     id: 'muslimah-tech-summit',
     title: 'Muslimah Tech Summit Pitch-a-thon',
-    badge: '1st Runner-Up',
+    badge: 'Winner',
     description:
       'Built HerDeen, an Islamic-centered productivity tool for Muslim women, finishing as 1st runner-up.',
     actionLabel: 'View Project',
@@ -91,7 +91,7 @@ export const HACKATHONS: HackathonItem[] = [
   {
     id: 'lasu-mega-hackathon',
     title: 'LASU Mega Hackathon',
-    badge: '1st Runner-Up',
+    badge: 'Winner',
     description:
       'Pitched HerDeen, an Islamic-centered productivity tool for Muslim women, finishing as 1st runner-up.',
     actionLabel: 'View Project',
@@ -101,7 +101,7 @@ export const HACKATHONS: HackathonItem[] = [
   {
     id: 'stripe-pitchathon',
     title: 'Stripe Pitchathon',
-    badge: '1st Runner-Up',
+    badge: 'Winner',
     description:
       'Pitched FoodBridge, a platform tackling food distribution and surplus reduction, emerging as 1st runner-up.',
     actionLabel: 'View Project',

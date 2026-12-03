@@ -34,28 +34,28 @@ function HackathonCard({ item, index, isOpen, onToggle }: HackathonCardProps) {
           onToggle();
         }
       }}
-      className={`group w-full rounded-2xl border transition-all duration-300 cursor-pointer select-none px-5 sm:px-6 py-4 sm:py-5 ${
+      className={`group w-full rounded-[1.25rem] border transition-all duration-300 cursor-pointer select-none p-6 ${
         isOpen
-          ? 'border-zinc-300 dark:border-white/20 bg-zinc-50/70 dark:bg-white/[0.03] shadow-xs'
-          : 'border-[#00000012] dark:border-[#FFFFFF14] bg-transparent hover:border-zinc-300 dark:hover:border-white/20 hover:bg-zinc-50/40 dark:hover:bg-white/[0.015]'
+          ? 'border-zinc-300 dark:border-white/20 bg-zinc-50/70 dark:bg-[#181818] shadow-xs'
+          : 'border-[#0000001A] dark:border-[#FFFFFF1A] bg-transparent hover:border-zinc-300 dark:hover:border-white/20 hover:bg-zinc-50/40 dark:hover:bg-white/[0.015]'
       }`}
     >
       {/* Top Row: Hackathon Title & Circular Down Arrow */}
-      <div className="flex items-center justify-between gap-4 min-h-[2.25rem]">
-        <h3 className="text-[0.95rem] sm:text-[1rem] font-normal text-[#181818] dark:text-[#FFFFFF] leading-snug">
+      <div className="flex items-center justify-between gap-4 min-h-[1.88rem]">
+        <h3 className="text-[0.95rem] font-normal text-[#000000] dark:text-[#FFFFFF] leading-snug">
           {item.title}
         </h3>
 
         <motion.span
           animate={{ rotate: isOpen ? 180 : 0 }}
           transition={{ type: 'spring', stiffness: 360, damping: 24 }}
-          className={`shrink-0 w-8 h-8 rounded-full border flex items-center justify-center transition-colors duration-200 ${
+          className={`shrink-0 w-7.5 h-7.5 rounded-full border flex items-center justify-center transition-colors duration-200 ${
             isOpen
               ? 'border-zinc-400 dark:border-white/30 text-[#181818] dark:text-white bg-white dark:bg-white/10'
               : 'border-[#00000014] dark:border-[#FFFFFF1A] text-[#00000080] dark:text-[#FFFFFF80] group-hover:border-zinc-300 dark:group-hover:border-white/25 group-hover:text-[#181818] dark:group-hover:text-white'
           }`}
         >
-          <ArrowDown className="w-3.5 h-3.5 stroke-[1.75]" />
+          <ArrowDown className="w-2.5 h-2.5 stroke-[1.75]" />
         </motion.span>
       </div>
 
@@ -132,8 +132,8 @@ export default function Hackathons() {
   };
 
   return (
-    <section className="w-full px-3 sm:px-6 lg:px-10 my-4">
-      <div className="w-full rounded-[2rem] sm:rounded-[2.25rem] bg-white dark:bg-[#181818] border border-black/[0.03] dark:border-white/[0.04] py-14 sm:py-24 px-6 sm:px-12 transition-colors duration-300">
+    <section className="w-full lg:p-[1.563rem] p-2.5 my-4">
+      <div className="w-full rounded-[2.5rem] sm:rounded-[1rem] bg-white dark:bg-[#181818] border border-black/[0.03] dark:border-white/[0.04] py-14 sm:py-24 px-6 sm:px-12 transition-colors duration-300">
         <div className="max-w-4xl mx-auto">
           {/* Header Row: Title on Left, Intro Copy on Right */}
           <motion.div
@@ -141,7 +141,7 @@ export default function Hackathons() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-            className="flex flex-col md:flex-row md:items-start justify-between gap-3 md:gap-12 mb-12 sm:mb-16"
+            className="flex flex-col md:flex-row md:items-start justify-between gap-3 md:gap-12 mb-20 sm:mb-10"
           >
             <h2 className="text-[2rem] font-normal tracking-tight text-[#000000] dark:text-[#FFFFFF] shrink-0">
               Hackathons
