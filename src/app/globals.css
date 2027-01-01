@@ -5,6 +5,13 @@
 @theme inline {
   --font-sans: var(--font-poppins), sans-serif;
   --font-heading: var(--font-sora), sans-serif;
+  --animate-marquee: marquee 28s linear infinite;
+
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
 }
 
 @layer base {
